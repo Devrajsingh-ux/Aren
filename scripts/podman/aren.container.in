@@ -1,0 +1,28 @@
+# Aren gateway — Podman Quadlet (rootless)
+# Installed by setup-podman.sh into aren's ~/.config/containers/systemd/
+# {{AREN_HOME}} is replaced at install time.
+
+[Unit]
+Description=Aren gateway (rootless Podman)
+
+[Container]
+Image=aren:local
+ContainerName=aren
+UserNS=keep-id
+# Keep container UID/GID aligned with the invoking user so mounted config is readable.
+User=%U:%G
+Volume={{AREN_HOME}}/.aren:/home/node/.aren:Z
+EnvironmentFile={{AREN_HOME}}/.aren/.env
+Environment=HOME=/home/node
+Environment=TERM=xterm-256color
+PublishPort=18789:18789
+PublishPort=18790:18790
+Pull=never
+Exec=node dist/index.js gateway --bind lan --port 18789
+
+[Service]
+TimeoutStartSec=300
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

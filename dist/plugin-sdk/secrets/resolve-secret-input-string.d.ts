@@ -1,0 +1,12 @@
+import type { ArenConfig } from "../config/config.js";
+import { type SecretRef } from "../config/types.secrets.js";
+type SecretDefaults = NonNullable<ArenConfig["secrets"]>["defaults"];
+export declare function resolveSecretInputString(params: {
+    config: ArenConfig;
+    value: unknown;
+    env: NodeJS.ProcessEnv;
+    defaults?: SecretDefaults;
+    normalize?: (value: unknown) => string | undefined;
+    onResolveRefError?: (error: unknown, ref: SecretRef) => never;
+}): Promise<string | undefined>;
+export {};

@@ -1,0 +1,20 @@
+// Default signing values for shared/repo builds.
+// Auto-selected local team overrides live in .local-signing.xcconfig (git-ignored).
+// Manual local overrides can go in LocalSigning.xcconfig (git-ignored).
+
+AREN_CODE_SIGN_STYLE = Manual
+AREN_DEVELOPMENT_TEAM = Y5PE65HELJ
+
+AREN_APP_BUNDLE_ID = ai.aren.client
+AREN_SHARE_BUNDLE_ID = ai.aren.client.share
+AREN_WATCH_APP_BUNDLE_ID = ai.aren.client.watchkitapp
+AREN_WATCH_EXTENSION_BUNDLE_ID = ai.aren.client.watchkitapp.extension
+AREN_ACTIVITY_WIDGET_BUNDLE_ID = ai.aren.client.activitywidget
+
+AREN_APP_PROFILE = ai.aren.client Development
+AREN_SHARE_PROFILE = ai.aren.client.share Development
+
+// Keep local includes after defaults: xcconfig is evaluated top-to-bottom,
+// so later assignments in local files override the defaults above.
+#include? ".local-signing.xcconfig"
+#include? "LocalSigning.xcconfig"

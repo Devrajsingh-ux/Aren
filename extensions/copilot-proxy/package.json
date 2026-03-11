@@ -1,0 +1,12 @@
+{
+  "name": "@aren/copilot-proxy",
+  "version": "2026.3.9",
+  "private": true,
+  "description": "Aren Copilot Proxy provider plugin",
+  "type": "module",
+  "aren": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

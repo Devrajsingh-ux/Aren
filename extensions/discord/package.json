@@ -1,0 +1,11 @@
+{
+  "name": "@aren/discord",
+  "version": "2026.3.9",
+  "description": "Aren Discord channel plugin",
+  "type": "module",
+  "aren": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

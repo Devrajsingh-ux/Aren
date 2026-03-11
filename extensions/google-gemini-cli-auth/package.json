@@ -1,0 +1,12 @@
+{
+  "name": "@aren/google-gemini-cli-auth",
+  "version": "2026.3.9",
+  "private": true,
+  "description": "Aren Gemini CLI OAuth provider plugin",
+  "type": "module",
+  "aren": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

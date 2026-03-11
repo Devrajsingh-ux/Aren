@@ -1,0 +1,10 @@
+import type { ArenConfig } from "../config/config.js";
+import { AcpRuntimeError } from "./runtime/errors.js";
+export type AcpDispatchPolicyState = "enabled" | "acp_disabled" | "dispatch_disabled";
+export declare function isAcpEnabledByPolicy(cfg: ArenConfig): boolean;
+export declare function resolveAcpDispatchPolicyState(cfg: ArenConfig): AcpDispatchPolicyState;
+export declare function isAcpDispatchEnabledByPolicy(cfg: ArenConfig): boolean;
+export declare function resolveAcpDispatchPolicyMessage(cfg: ArenConfig): string | null;
+export declare function resolveAcpDispatchPolicyError(cfg: ArenConfig): AcpRuntimeError | null;
+export declare function isAcpAgentAllowedByPolicy(cfg: ArenConfig, agentId: string): boolean;
+export declare function resolveAcpAgentPolicyError(cfg: ArenConfig, agentId: string): AcpRuntimeError | null;

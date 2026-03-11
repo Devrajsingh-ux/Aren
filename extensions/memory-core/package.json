@@ -1,0 +1,20 @@
+{
+  "name": "@aren/memory-core",
+  "version": "2026.3.9",
+  "private": true,
+  "description": "Aren core memory search plugin",
+  "type": "module",
+  "peerDependencies": {
+    "aren": ">=2026.3.7"
+  },
+  "peerDependenciesMeta": {
+    "aren": {
+      "optional": true
+    }
+  },
+  "aren": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

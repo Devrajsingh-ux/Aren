@@ -1,0 +1,15 @@
+// Copy to LocalSigning.xcconfig for personal local signing overrides.
+// This file is only an example and should stay committed.
+
+AREN_CODE_SIGN_STYLE = Automatic
+AREN_DEVELOPMENT_TEAM = YOUR_TEAM_ID
+
+AREN_APP_BUNDLE_ID = ai.aren.client
+AREN_SHARE_BUNDLE_ID = ai.aren.client.share
+AREN_ACTIVITY_WIDGET_BUNDLE_ID = ai.aren.client.activitywidget
+AREN_WATCH_APP_BUNDLE_ID = ai.aren.client.watchkitapp
+AREN_WATCH_EXTENSION_BUNDLE_ID = ai.aren.client.watchkitapp.extension
+
+// Leave empty with automatic signing.
+AREN_APP_PROFILE =
+AREN_SHARE_PROFILE =

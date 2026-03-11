@@ -1,0 +1,12 @@
+{
+  "name": "@aren/imessage",
+  "version": "2026.3.9",
+  "private": true,
+  "description": "Aren iMessage channel plugin",
+  "type": "module",
+  "aren": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
